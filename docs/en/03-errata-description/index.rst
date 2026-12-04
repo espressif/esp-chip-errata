@@ -324,6 +324,8 @@ All Errata Descriptions
 
         .. include:: esp32s31/vdd-spi-1v8-boot-unavailable.rst
         .. include:: shared/ecdsa-invalid-r-and-s-signature-accepted.rst
+        .. include:: esp32s31/trng-nist-conditioning-skipped-every-32-cycles.rst
+        .. include:: esp32s31/sdc-invalid-r-and-s-signature-accepted.rst
 
     .. only:: latex
 
@@ -332,3 +334,5 @@ All Errata Descriptions
 
             esp32s31/vdd-spi-1v8-boot-unavailable
             shared/ecdsa-invalid-r-and-s-signature-accepted
+            esp32s31/trng-nist-conditioning-skipped-every-32-cycles
+            esp32s31/sdc-invalid-r-and-s-signature-accepted

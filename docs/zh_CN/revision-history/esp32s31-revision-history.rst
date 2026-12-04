@@ -5,6 +5,11 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-12-04
+     - v0.3
+     -  - :doc:`/03-errata-description/index`
+            - 新增章节 :doc:`/03-errata-description/esp32s31/trng-nist-conditioning-skipped-every-32-cycles`
+            - 新增章节 :doc:`/03-errata-description/esp32s31/sdc-invalid-r-and-s-signature-accepted`
    * - 2026-10-22
      - v0.2
      -  - :doc:`/01-chip-identification/index`

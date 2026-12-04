@@ -5,6 +5,11 @@
    * - Date
      - Version
      - Release Notes
+   * - 2026-12-04
+     - v0.3
+     -  - :doc:`/03-errata-description/index`
+            - Added Section :doc:`/03-errata-description/esp32s31/trng-nist-conditioning-skipped-every-32-cycles`
+            - Added Section :doc:`/03-errata-description/esp32s31/sdc-invalid-r-and-s-signature-accepted`
    * - 2026-10-22
      - v0.2
      -  - :doc:`/01-chip-identification/index`
