@@ -23,6 +23,10 @@
      - SDC-892
      - :doc:`/03-errata-description/esp32s31/sdc-invalid-r-and-s-signature-accepted`
      - Y
+   * - RMT
+     - RMT-897
+     - :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
+     - Y
 
 | :sup:`1` ECDSA_DS: ECDSA 数字签名外设。
 | :sup:`2` RNG: 随机数发生器。

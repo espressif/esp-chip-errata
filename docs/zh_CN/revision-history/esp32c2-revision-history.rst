@@ -5,6 +5,10 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-12-11
+     - v1.5
+     -  - :doc:`/03-errata-description/index`
+            - 新增章节 :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
    * - 2026-10-15
      - v1.4
      -  - :doc:`/03-errata-description/index`

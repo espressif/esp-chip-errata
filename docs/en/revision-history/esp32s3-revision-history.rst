@@ -5,6 +5,9 @@
    * - Date
      - Version
      - Release Notes
+   * - 2026-12-11
+     - v1.4
+     - Added Section :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
    * - 2025-03-31
      - v1.3
      - Added Section :doc:`/03-errata-description/esp32s3/cache-hit-error-during-writeback`

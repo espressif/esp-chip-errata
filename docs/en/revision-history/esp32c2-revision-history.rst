@@ -5,6 +5,10 @@
    * - Date
      - Version
      - Release Notes
+   * - 2026-12-11
+     - v1.5
+     -  - :doc:`/03-errata-description/index`
+            - Added Section :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
    * - 2026-10-15
      - v1.4
      -  - :doc:`/03-errata-description/index`

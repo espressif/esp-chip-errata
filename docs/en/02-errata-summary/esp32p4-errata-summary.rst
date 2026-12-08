@@ -154,7 +154,7 @@
      -
      -
      -
-   * - RMT
+   * - :rspan:`1` RMT
      - RMT-176
      - :doc:`/03-errata-description/shared/rmt-idle-level-cannot-be-controlled`
      - Y
@@ -163,5 +163,13 @@
      -
      -
      -
+   * - RMT-897
+     - :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
+     - Y
+     - Y
+     - Y
+     - Y
+     - Y
+     - Y
 
 \ :sup:`1` ECDSA_DS: ECDSA Digital Signature Peripheral.

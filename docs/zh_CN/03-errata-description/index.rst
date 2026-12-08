@@ -8,6 +8,7 @@
     .. only:: html
 
         .. include:: shared/cpu-misaligned-memory-access-may-lead-to-exception.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
         .. include:: shared/sar-adc-adc2-not-work.rst
         .. include:: {IDF_TARGET_PATH_NAME}/sar-adc-continous-insufficient-read.rst
 
@@ -17,6 +18,7 @@
             :hidden:
 
             shared/cpu-misaligned-memory-access-may-lead-to-exception
+            shared/rmt-false-memory-empty-or-full-status
             shared/sar-adc-adc2-not-work
             {IDF_TARGET_PATH_NAME}/sar-adc-continous-insufficient-read
 
@@ -61,6 +63,7 @@
         .. include:: {IDF_TARGET_PATH_NAME}/lcd-equ-sysclk-issue.rst
         .. include:: {IDF_TARGET_PATH_NAME}/usb-otg-download-func-bug.rst
         .. include:: shared/rmt-idle-level-cannot-be-controlled.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
         .. include:: shared/tchsen-scan-done-int-raw-data-undefined.rst
         .. include:: shared/sar-adc-adc2-not-work.rst
 
@@ -75,6 +78,7 @@
             {IDF_TARGET_PATH_NAME}/lcd-equ-sysclk-issue
             {IDF_TARGET_PATH_NAME}/usb-otg-download-func-bug
             shared/rmt-idle-level-cannot-be-controlled
+            shared/rmt-false-memory-empty-or-full-status
             shared/tchsen-scan-done-int-raw-data-undefined
             shared/sar-adc-adc2-not-work
 
@@ -127,6 +131,7 @@
 
         .. include:: shared/cpu-misaligned-memory-access-may-lead-to-exception.rst
         .. include:: {IDF_TARGET_PATH_NAME}/crystal-40mhz-not-work.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
 
     .. only:: latex
 
@@ -135,6 +140,7 @@
 
             shared/cpu-misaligned-memory-access-may-lead-to-exception
             {IDF_TARGET_PATH_NAME}/crystal-40mhz-not-work
+            shared/rmt-false-memory-empty-or-full-status
 
 
 .. only:: esp32s2
@@ -262,6 +268,7 @@
         .. include:: esp32p4/data-errors-caused-by-asynchronous-timing-issues-in-the-mspi-address-overlap-detection-function.rst
         .. include:: shared/i2c-fail-in-multiple-reads-operation.rst
         .. include:: shared/rmt-idle-level-cannot-be-controlled.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
 
     .. only:: latex
 
@@ -283,6 +290,7 @@
             esp32p4/data-errors-caused-by-asynchronous-timing-issues-in-the-mspi-address-overlap-detection-function
             shared/i2c-fail-in-multiple-reads-operation
             shared/rmt-idle-level-cannot-be-controlled
+            shared/rmt-false-memory-empty-or-full-status
 
 .. only:: esp32c5
 
@@ -293,6 +301,7 @@
         .. include:: {IDF_TARGET_PATH_NAME}/huk-unavailable.rst
         .. include:: {IDF_TARGET_PATH_NAME}/flash-manual-encryption-failure.rst
         .. include:: {IDF_TARGET_PATH_NAME}/ecc-memory-power-down-bypasses-verification.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
 
     .. only:: latex
 
@@ -304,6 +313,7 @@
             {IDF_TARGET_PATH_NAME}/huk-unavailable
             {IDF_TARGET_PATH_NAME}/flash-manual-encryption-failure
             {IDF_TARGET_PATH_NAME}/ecc-memory-power-down-bypasses-verification
+            shared/rmt-false-memory-empty-or-full-status
 
 
 .. only:: esp32c61
@@ -328,6 +338,7 @@
         .. include:: shared/ecdsa-invalid-r-and-s-signature-accepted.rst
         .. include:: esp32s31/trng-nist-conditioning-skipped-every-32-cycles.rst
         .. include:: esp32s31/sdc-invalid-r-and-s-signature-accepted.rst
+        .. include:: shared/rmt-false-memory-empty-or-full-status.rst
 
     .. only:: latex
 
@@ -338,3 +349,4 @@
             shared/ecdsa-invalid-r-and-s-signature-accepted
             esp32s31/trng-nist-conditioning-skipped-every-32-cycles
             esp32s31/sdc-invalid-r-and-s-signature-accepted
+            shared/rmt-false-memory-empty-or-full-status

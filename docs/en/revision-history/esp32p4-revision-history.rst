@@ -9,6 +9,7 @@
      - v1.6
      -  - :doc:`/03-errata-description/index`
             - Added Section :doc:`/03-errata-description/esp32p4/vdd-lp-back-drive-when-vdd-bat-supplies-deep-sleep`
+            - Added Section :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
    * - 2026-11-17
      - v1.5
      -  - :doc:`/03-errata-description/index`

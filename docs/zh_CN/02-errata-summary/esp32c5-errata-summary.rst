@@ -45,3 +45,10 @@
      -
      - Y
      - Y
+   * - RMT
+     - RMT-897
+     - :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
+     - Y
+     - Y
+     - Y
+     - Y

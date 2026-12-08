@@ -130,8 +130,8 @@ documents:
       soc_series_base_filter: ESP32-S3
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.3 # or specific version number
-      revision_date: 2025-03-31
+      version: v1.4 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32s3/index.html
@@ -156,8 +156,8 @@ documents:
       soc_series_base_filter: ESP32-S3
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.3 # or specific version number
-      revision_date: 2025-03-31 # or generate automatically?
+      version: v1.4 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32s3/index.html
@@ -183,8 +183,8 @@ documents:
       soc_series_base_filter: ESP32-C2
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.4 # or specific version number
-      revision_date: 2026-10-15
+      version: v1.5 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c2/index.html
@@ -210,8 +210,8 @@ documents:
       soc_series_base_filter: ESP32-C2
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.4 # or specific version number
-      revision_date: 2026-10-15 # or generate automatically?
+      version: v1.5 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32c2/index.html
@@ -236,8 +236,8 @@ documents:
       soc_series_base_filter: ESP32-C3
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.3 # or specific version number
-      revision_date: 2026-08-18
+      version: v1.4 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c3/index.html
@@ -262,8 +262,8 @@ documents:
       soc_series_base_filter: ESP32-C3
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.3 # or specific version number
-      revision_date: 2026-08-18 # or generate automatically?
+      version: v1.4 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32c3/index.html
@@ -392,8 +392,8 @@ documents:
       soc_series_base_filter: ESP32-P4
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.5 # or specific version number
-      revision_date: 2026-11-17
+      version: v1.6 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32p4/index.html
@@ -418,8 +418,8 @@ documents:
       soc_series_base_filter: ESP32-P4
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.5 # or specific version number
-      revision_date: 2026-11-17 # or generate automatically?
+      version: v1.6 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32p4/index.html
@@ -444,8 +444,8 @@ documents:
       soc_series_base_filter: ESP32-C5
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.2 # or specific version number
-      revision_date: 2026-06-12
+      version: v1.3 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32c5/index.html
@@ -470,8 +470,8 @@ documents:
       soc_series_base_filter: ESP32-C5
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v1.2 # or specific version number
-      revision_date: 2026-06-12 # or generate automatically?
+      version: v1.3 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32c5/index.html
@@ -551,8 +551,8 @@ documents:
       soc_series_base_filter: ESP32-S31
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v0.3 # or specific version number
-      revision_date: 2026-12-04
+      version: v0.4 # or specific version number
+      revision_date: 2026-12-11
       language: en # or cn
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32s31/index.html
@@ -577,8 +577,8 @@ documents:
       soc_series_base_filter: ESP32-S31
       document_type: errata # or errata, datasheet, reference, book, guide, application note
       document_type_old_website: datasheet & errata
-      version: v0.3 # or specific version number
-      revision_date: 2026-12-04 # or generate automatically?
+      version: v0.4 # or specific version number
+      revision_date: 2026-12-11 # or generate automatically?
       language: cn # or en
       document_storage: docs
       document_link: https://docs.espressif.com/projects/esp-chip-errata/zh_CN/latest/esp32s31/index.html

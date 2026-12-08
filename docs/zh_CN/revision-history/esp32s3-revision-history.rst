@@ -5,6 +5,9 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-12-11
+     - v1.4
+     - 新增章节 :doc:`/03-errata-description/shared/rmt-false-memory-empty-or-full-status`
    * - 2025-03-31
      - v1.3
      - 新增章节 :doc:`/03-errata-description/esp32s3/cache-hit-error-during-writeback`
