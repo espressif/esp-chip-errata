@@ -1,4 +1,4 @@
-[Analog-765] Output Regulators Cannot Generate a Reliable Supply When Peripheral Power Domain Is Off
+[ANALOG-765] Output Regulators Cannot Generate a Reliable Supply When Peripheral Power Domain Is Off
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. only:: esp32p4

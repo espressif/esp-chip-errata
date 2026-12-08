@@ -5,6 +5,10 @@
    * - Date
      - Version
      - Release Notes
+   * - 2026-12-11
+     - v1.6
+     -  - :doc:`/03-errata-description/index`
+            - Added Section :doc:`/03-errata-description/esp32p4/vdd-lp-back-drive-when-vdd-bat-supplies-deep-sleep`
    * - 2026-11-17
      - v1.5
      -  - :doc:`/03-errata-description/index`
