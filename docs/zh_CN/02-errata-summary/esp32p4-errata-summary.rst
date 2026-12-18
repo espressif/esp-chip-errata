@@ -101,7 +101,16 @@
      - v3.0
      - v3.1
      - v3.2
-   * - :rspan:`1` ECDSA_DS :sup:`1`
+   * - ECC
+     - ECC-893
+     - :doc:`/03-errata-description/shared/ecc-p384-point-multiplication-incorrect-result`
+     -
+     -
+     - Y
+     - Y
+     - Y
+     - Y
+   * - :rspan:`2` ECDSA_DS :sup:`1`
      - ECDSA_DS-836
      - :doc:`../03-errata-description/shared/ecdsa-invalid-r-and-s-signature-accepted`
      -
@@ -118,6 +127,14 @@
      -
      -
      -
+   * - ECDSA_DS-900
+     - :doc:`../03-errata-description/shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n`
+     -
+     -
+     - Y
+     - Y
+     - Y
+     - Y
    * - :rspan:`2` MSPI
      - MSPI-749
      - :doc:`/03-errata-description/esp32p4/load-access-fault-during-power-on-or-deepsleep-wakeup`

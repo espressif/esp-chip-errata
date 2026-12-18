@@ -1,6 +1,12 @@
 [ECC-893] P-384 Point Multiplication Returns an Incorrect Result for Some Points
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. only:: esp32p4
+
+   .. tags::
+
+      v1.3, v3.0, v3.1, v3.2
+
 .. only:: esp32s31
 
    .. tags::

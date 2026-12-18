@@ -5,6 +5,11 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-12-22
+     - v1.7
+     -  - :doc:`/03-errata-description/index`
+            - 新增章节 :doc:`/03-errata-description/shared/ecc-p384-point-multiplication-incorrect-result`
+            - 新增章节 :doc:`/03-errata-description/shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n`
    * - 2026-12-11
      - v1.6
      -  - :doc:`/03-errata-description/index`
@@ -32,6 +37,14 @@
         - :doc:`/03-errata-description/index`
             - 在章节 :doc:`/03-errata-description/esp32p4/secure-download-mode-flash-power-on-failure` 中，解决方案更新为“已在芯片版本 v3.2 中修复”
             - 新增章节 :doc:`/03-errata-description/esp32p4/device-hang-when-flash-power-on-sequence-runs-twice-with-rom-download-xpd-on-efuse`
+
+.. list-table::
+   :header-rows: 1
+   :widths: 2 1 7
+
+   * - 日期
+     - 版本
+     - 发布说明
    * - 2026-02-12
      - v1.1
      -  - :doc:`/01-chip-identification/index`

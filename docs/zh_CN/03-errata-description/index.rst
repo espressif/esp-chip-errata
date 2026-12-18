@@ -261,8 +261,10 @@
         .. include:: esp32p4/vdd-lp-back-drive-when-vdd-bat-supplies-deep-sleep.rst
         .. include:: esp32p4/unauthorized-ahb-access-may-block-subsequent-psram-or-flash-transactions.rst
         .. include:: esp32p4/gdma-axi-read-permission-registers-do-not-control-individual-peripherals.rst
+        .. include:: ./shared/ecc-p384-point-multiplication-incorrect-result.rst
         .. include:: ./shared/ecdsa-invalid-r-and-s-signature-accepted.rst
         .. include:: ./shared/ecdsa-invalid-s-signature-accepted.rst
+        .. include:: ./shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n.rst
         .. include:: esp32p4/load-access-fault-during-power-on-or-deepsleep-wakeup.rst
         .. include:: esp32p4/unaligned-dma-read-operations-may-return-old-data-when-accessing-overlapping-addresses.rst
         .. include:: esp32p4/data-errors-caused-by-asynchronous-timing-issues-in-the-mspi-address-overlap-detection-function.rst
@@ -283,8 +285,10 @@
             esp32p4/vdd-lp-back-drive-when-vdd-bat-supplies-deep-sleep
             esp32p4/unauthorized-ahb-access-may-block-subsequent-psram-or-flash-transactions
             esp32p4/gdma-axi-read-permission-registers-do-not-control-individual-peripherals
+            ./shared/ecc-p384-point-multiplication-incorrect-result.rst
             ./shared/ecdsa-invalid-r-and-s-signature-accepted.rst
             ./shared/ecdsa-invalid-s-signature-accepted.rst
+            ./shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n.rst
             esp32p4/load-access-fault-during-power-on-or-deepsleep-wakeup
             esp32p4/unaligned-dma-read-operations-may-return-old-data-when-accessing-overlapping-addresses
             esp32p4/data-errors-caused-by-asynchronous-timing-issues-in-the-mspi-address-overlap-detection-function
