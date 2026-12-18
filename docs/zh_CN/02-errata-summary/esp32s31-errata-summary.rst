@@ -7,21 +7,32 @@
      - :rspan:`1` 描述
      - 影响版本
    * - v0.0
-   * - SPI
-     - SPI-855
-     - :doc:`/03-errata-description/esp32s31/vdd-spi-1v8-boot-unavailable`
+   * - ECC
+     - ECC-893
+     - :doc:`/03-errata-description/shared/ecc-p384-point-multiplication-incorrect-result`
      - Y
-   * - ECDSA_DS\ :sup:`1`
+   * - :rspan:`1` ECDSA_DS\ :sup:`1`
      - ECDSA_DS-836
      - :doc:`/03-errata-description/shared/ecdsa-invalid-r-and-s-signature-accepted`
      - Y
-   * - RNG\ :sup:`2`
+   * - ECDSA_DS-900
+     - :doc:`/03-errata-description/shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n`
+     - Y
+   * - SDC\ :sup:`2`
+     - SDC-892
+     - :doc:`/03-errata-description/esp32s31/sdc-invalid-r-and-s-signature-accepted`
+     - Y
+   * - RNG\ :sup:`3`
      - RNG-891
      - :doc:`/03-errata-description/esp32s31/trng-nist-conditioning-skipped-every-32-cycles`
      - Y
-   * - SDC\ :sup:`3`
-     - SDC-892
-     - :doc:`/03-errata-description/esp32s31/sdc-invalid-r-and-s-signature-accepted`
+   * - LCD
+     - LCD-879
+     - :doc:`/03-errata-description/esp32s31/lcd-multiple-vsync-when-vtotal-exceeds-1024`
+     - Y
+   * - SPI
+     - SPI-855
+     - :doc:`/03-errata-description/esp32s31/vdd-spi-1v8-boot-unavailable`
      - Y
    * - RMT
      - RMT-897
@@ -29,5 +40,5 @@
      - Y
 
 | :sup:`1` ECDSA_DS: ECDSA 数字签名外设。
-| :sup:`2` RNG: 随机数发生器。
-| :sup:`3` SDC: 安全调试控制器。
+| :sup:`2` SDC: 安全调试控制器。
+| :sup:`3` RNG: 随机数发生器。

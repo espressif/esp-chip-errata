@@ -5,6 +5,12 @@
    * - 日期
      - 版本
      - 发布说明
+   * - 2026-12-18
+     - v0.5
+     -  - :doc:`/03-errata-description/index`
+            - 新增章节 :doc:`/03-errata-description/shared/ecc-p384-point-multiplication-incorrect-result`
+            - 新增章节 :doc:`/03-errata-description/shared/ecdsa-verification-rejects-valid-signature-when-rx-ge-n`
+            - 新增章节 :doc:`/03-errata-description/esp32s31/lcd-multiple-vsync-when-vtotal-exceeds-1024`
    * - 2026-12-11
      - v0.4
      -  - :doc:`/03-errata-description/index`
